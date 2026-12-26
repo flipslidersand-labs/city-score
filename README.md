@@ -9,6 +9,16 @@ A residential scoring engine for Japanese cities — evaluates livability using 
 
 ---
 
+## Status / 現状
+
+- Updated: 2026-12-26
+- Stage: The CLI and Streamlit UI that rank 1,741 Japanese municipalities by six indicators are implemented. Bundled data is synthetic. The last functional fix was on 2026-09-12; later changes are mostly CI and docs.
+- Next: The only planned item is #57 (rename the PyPI distribution, since the name is taken).
+
+- 更新日: 2026-12-26
+- 段階: 全国 1,741 市区町村を 6 指標で順位づけする CLI と画面(Streamlit)は実装済み。同梱データは合成の見本。中身の修正は 2026-09-12 が最後で、その後は CI と文書が中心。
+- 次にやること: 決まっているのは #57(PyPI で名前が使われているので配布名を変える)だけ。
+
 ## English
 
 ### Overview
